@@ -142,6 +142,7 @@ Folder paths are stable. Prefer this index over scrolling the raw file tree.
 |-----|--------|
 | [Archetype](./htb_Archetype_writeup/) | `htb_Archetype_writeup` |
 | [Arctic](./htb_Arctic_writeup/) | `htb_Arctic_writeup` |
+| [Bank](./htb_Bank_writeup/) | `htb_Bank_writeup` |
 | [Base](./htb_Base_writeup/) | `htb_Base_writeup` |
 | [Bastard](./htb_Bastard_writeup/) | `htb_Bastard_writeup` |
 | [Beep](./htb_Beep_writeup/) | `htb_Beep_writeup` |
