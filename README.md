@@ -146,6 +146,7 @@ Folder paths are stable. Prefer this index over scrolling the raw file tree.
 | [Base](./htb_Base_writeup/) | `htb_Base_writeup` |
 | [Bastard](./htb_Bastard_writeup/) | `htb_Bastard_writeup` |
 | [Beep](./htb_Beep_writeup/) | `htb_Beep_writeup` |
+| [Brainfuck](./htb_Brainfuck_writeup/) | `htb_Brainfuck_writeup` |
 | [Cap](./htb_Cap_writeup/) | `htb_Cap_writeup` |
 | [Cohort](./htb_Cohort_writeup/) | `htb_Cohort_writeup` |
 | [Cronos](./htb_Cronos_writeup/) | `htb_Cronos_writeup` |
