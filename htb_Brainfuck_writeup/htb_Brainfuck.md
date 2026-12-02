@@ -22,9 +22,6 @@
 - [Artifacts](#artifacts)
 - [Lab Insights](#lab-insights)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
 # Context
 
 Lab link: [https://app.hackthebox.com/machines/Brainfuck](https://app.hackthebox.com/machines/Brainfuck)
