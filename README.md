@@ -153,6 +153,7 @@ Folder paths are stable. Prefer this index over scrolling the raw file tree.
 | [Devel](./htb_Devel_writeup/) | `htb_Devel_writeup` |
 | [Granny](./htb_Granny_writeup/) | `htb_Granny_writeup` |
 | [Included](./htb_Included_writeup/) | `htb_Included_writeup` |
+| [Lazy](./htb_Lazy_writeup/) | `htb_Lazy_writeup` |
 | [Legacy](./htb_Legacy_writuep/) | `htb_Legacy_writuep` |
 | [Lockpick](./htb_Lockpick_writeup/) | `htb_Lockpick_writeup` |
 | [Markup](./htb_Markup_writeup/) | `htb_Markup_writeup` |
