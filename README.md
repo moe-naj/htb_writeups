@@ -163,6 +163,7 @@ Folder paths are stable. Prefer this index over scrolling the raw file tree.
 | [Optimum](./htb_Optimum_writeup/) | `htb_Optimum_writeup` |
 | [Pennyworth](./htb_Pennyworth_writeup/) | `htb_Pennyworth_writeup` |
 | [Popcorn](./htb_Popcorn_writeup/) | `htb_Popcorn_writeup` |
+| [Sneaky](./htb_Sneaky_writeup/) | `htb_Sneaky_writeup` |
 | [Tactics](./htb_tactics_writeup/) | `htb_tactics_writeup` |
 | [Tenten](./htb_Tenten_writeup/) | `htb_Tenten_writeup` |
 | [Unified](./htb_Unified_writeup/) | `htb_Unified_writeup` |
