@@ -49,6 +49,8 @@ PORT      STATE         SERVICE      VERSION
 
 # Breakthrough 1 TFTP Config Leaking Squid Credentials
 
+A UDP scan revealed `69/udp` (tftp) in an ambiguous `open|filtered` state while other common ports resolved cleanly to `closed`, suggesting a real but silent service. Manually guessing a Squid-specific path (`get /etc/squid/passwords`) succeeded, leaking an Apache `apr1` password hash for the `kalamari` realm user seen earlier in the proxy's Basic Auth prompt. The hash was cracked instantly with John the Ripper against `rockyou.txt`, yielding credentials `kalamari:ihateseafood`.
+
 ```bash
 $ tftp joker.htb                            
 tftp> get /etc/squid/passwords
