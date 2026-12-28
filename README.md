@@ -97,6 +97,7 @@ Folder paths are stable. Prefer this index over scrolling the raw file tree.
 | [Obfuscated](./ccd_Obfuscated_writeup/) | `ccd_Obfuscated_writeup` |
 | [Operation Cronos / LockBit](./ccd_Operation_Cronos_Lockbit_writeup/) | `ccd_Operation_Cronos_Lockbit_writeup` |
 | [PacketMaze](./ccd_PacketMaze_writeup/) | `ccd_PacketMaze_writeup` |
+| [Penumbra](./ccd_Penumbra_writeup/) | `ccd_Penumbra_writeup` |
 | [Phishy](./ccd_Phishy_writeup/) | `ccd_Phishy_writeup` |
 | [Poisoned PyTorch](./ccd_Poisoned_PyTorch_writeup/) | `ccd_Poisoned_PyTorch_writeup` |
 | [ProPDF](./ccd_ProPDF_writeup/) | `ccd_ProPDF_writeup` |
